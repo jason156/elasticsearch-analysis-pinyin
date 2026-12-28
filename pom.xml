@@ -12,7 +12,7 @@
     <inceptionYear>2012</inceptionYear>
 
     <properties>
-        <elasticsearch.version>7.16.0</elasticsearch.version>
+        <elasticsearch.version>7.17.25</elasticsearch.version>
         <maven.compiler.target>1.8</maven.compiler.target>
         <elasticsearch.assembly.descriptor>${project.basedir}/src/main/assemblies/plugin.xml</elasticsearch.assembly.descriptor>
         <elasticsearch.plugin.name>analysis-pinyin</elasticsearch.plugin.name>
@@ -98,7 +98,7 @@
    <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-api</artifactId>
-            <version>2.17.1</version>
+            <version>2.25.5</version>
         </dependency>
 
 
@@ -147,7 +147,7 @@
         <dependency>
             <groupId>junit</groupId>
             <artifactId>junit</artifactId>
-            <version>4.9</version>
+            <version>4.13.1</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
